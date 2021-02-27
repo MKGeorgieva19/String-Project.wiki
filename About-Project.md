@@ -1,5 +1,5 @@
 <h1 align = "center">About Project</h1>
-<h2>1. Our Idea</h2>
+<h2> Our Idea</h2>
 <p>First, we want to make two interesting games, who everybody can play them. <br> The First Game is Guess the Word and the second game is Hangman.
 <br> Our code is written in C++.
 </p>
