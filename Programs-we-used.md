@@ -11,7 +11,7 @@
 <br>
 <h2>4. <a href="https://www.microsoft.com/bg-bg/microsoft-365/p/word/cfq7ttc0k7c7?=&ef_id=Cj0KCQiA-OeBBhDiARIsADyBcE6WXHe0BN1L1f_qIc_2t0bCdGiXfmVFV4A6FCMQqOIUEOkDMC-Sq08aAtTBEALw_wcB%3aG%3as&OCID=AID2100139_SEM_Cj0KCQiA-OeBBhDiARIsADyBcE6WXHe0BN1L1f_qIc_2t0bCdGiXfmVFV4A6FCMQqOIUEOkDMC-Sq08aAtTBEALw_wcB%3aG%3as&lnkd=Google_O365SMB_App&gclid=Cj0KCQiA-OeBBhDiARIsADyBcE6WXHe0BN1L1f_qIc_2t0bCdGiXfmVFV4A6FCMQqOIUEOkDMC-Sq08aAtTBEALw_wcB&activetab=pivot%3aoverviewtab">Microsoft Word &nbsp;</a> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Microsoft_Word_2013_logo.svg/1200px-Microsoft_Word_2013_logo.svg.png" width = "40"></h2>
 <p>We used Microsoft Word for writing the documentation. </p>
-
+<br>
 <h2>5. <a href="https://www.microsoft.com/en-us/microsoft-365/powerpoint">Microsoft Powerpoint &nbsp;</a> <img src="https://bg.wizcase.com/wp-content/uploads/2020/02/Powerpoint-logo.png" width = "40"></h2>
 <br>
 <p>We used Microsoft Powerpoint for making the presentation. </p>
