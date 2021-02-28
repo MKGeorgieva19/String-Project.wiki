@@ -81,6 +81,13 @@
 </tr>
 
 <tr>
+<td>hangmanLost()</td>
+<td>Function that assures the lost game of hangman</td>
+<td>-</td>
+<td>void</td>
+</tr>
+
+<tr>
 <td>hangmanMenuAndOptions()</td>
 <td>Menu and options for the "Hangman" game</td>
 <td>-</td>
@@ -165,9 +172,15 @@
 </tr>
 
 <tr>
-<td>winMenu()</td>
-<td>Function that displays "You win" and ask us what we want to do next</td>
+<td>winMenuHangman()</td>
+<td>Function that appears after a win of hangman</td>
 <td>-</td>
 <td>void</td>
 </tr>
 
+<tr>
+<td>winMenuGuessTheWord()</td>
+<td>Function that displayes "You win" and ask us what we want to do next</td>
+<td>-</td>
+<td>void</td>
+</tr>
